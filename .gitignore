@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+data/
+fer2013/
+utkface/
+digits.pth
+digits_cnn.pth
+my_digit.png
